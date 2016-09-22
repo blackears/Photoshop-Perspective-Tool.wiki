@@ -10,57 +10,67 @@
 
 <p><a href="https://github.com/blackears/Photoshop-Perspective-Tool/releases" target="_blank">Go to Photoshop Perspective Tools on Github</a></p>
 
-<!--<p><a href="Perspective Grids.jsx">Download perspectiveGrids.jsx</a></p>-->
-
 <p>Download this file and unzip it.  Then copy the file 'Perspective Grids.jsx' it into your &lt;Abobe Photoshop&gt;/Presets/Scripts directory, then restart Photoshop. You can then run the script by selecting Files/Scripts/Perspective Grids.</p>
 <p>&nbsp;</p>
+
+
 <h2>Vanishing Point</h2>
 <p>Creates a path that shows a vanishing point with many spokes radiating from it. Can create multiple rings around the vanishing point, with each subsequent ring doubling the number of perspective lines.</p>
-<p><img src="dlgVp.png" width="494" height="280" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/dlgVp.png" width="494" height="280" /></p>
 <p>Num Spokes: Number of spokes in the inner ring.</p>
 <p>Num Rings: Number of rings about vanishing point.</p>
 <p>Inner Radius: Radius of the center ring.</p>
 <p>Angle: Rotation applied to path</p>
 <p>&nbsp;</p>
-<p><img src="pathVp.png" width="584" height="482" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/pathVp.png" width="584" height="482" /></p>
 <p>&nbsp;</p>
+
+
 <h2>Parallel Lines</h2>
 <p>A set of evenly spaced parallel lines used in one-point perspective.</p>
-<p><img src="dlgParallelLines.png" width="494" height="280" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/dlgParallelLines.png" width="494" height="280" /></p>
 <p>Num Lines: Number of lines to draw</p>
 <p>Span: Breadth in pixles that lines are spread across</p>
 <p>Line Length: Length of each line</p>
 <p>Angle: Rotation applied to path</p>
-<p><img src="pathParallelLines.png" width="452" height="400" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/pathParallelLines.png" width="452" height="400" /></p>
 <p>&nbsp;</p>
+
+
 <h2>Persp Parallel Lines</h2>
 <p>Parallel lines with diminishing spacing. Used in one point perspective where objects shrink into the distance. Each line indicates one step further into the distance.</p>
-<p><img src="dlgPerspParallelLines.png" width="494" height="280" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/dlgPerspParallelLines.png" width="494" height="280" /></p>
 <p>Num Lines: Number of lines to draw. Lines are drawn starting with the outside of the span and stepping toward the horizon. Since there are an infinite possible number on lines and since they get bunched together so densly after a while, only the first few lines are drawn.</p>
 <p>Span: Distance to cover with lines.</p>
 <p>Zoom: Spacing between lines. Larger zoom values produce more evenly spaced lines, much like what you'd see if looking through a telephoto lens.</p>
 <p>Line Length: Length of lines drawn.</p>
 <p>Angle: Rotation applied to path</p>
 <p>&nbsp;</p>
-<p><img src="pathPerspParallelLines.png" width="452" height="400" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/pathPerspParallelLines.png" width="452" height="400" /></p>
 <p>&nbsp;</p>
+
+
 <h2>Ellipses</h2>
 <p>An ellipse based grid used used for 4-point, multi point and other types of curved perspective.</p>
-<p><img src="dlgEllipse.png" width="494" height="280" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/dlgEllipse.png"/></p>
 <p>Num Lines: Number of lines between the horizon and top.</p>
 <p>Length: Length of horizon line.</p>
 <p>Height: Height of apogee of outermost line.</p>
 <p>Angle: Rotation applied to path</p>
-<p><img src="pathEllipse.png" width="452" height="400" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/pathEllipse.png" width="452" height="400" /></p>
 <p>&nbsp;</p>
+
+
 <h2>Parabolas</h2>
 <p>Parabolas used for the depth component of four point perspective.</p>
-<p><img src="dlgParabola.png" width="494" height="280" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/dlgParabola.png" width="494" height="280" /></p>
 <p>Num lines: Number of parabolas above the horizon line.</p>
 <p>Radius: Radius of circle parabolas are inscribed in.</p>
 <p>Angle: Rotation applied to path</p>
-<p><img src="pathParabola.png" width="452" height="400" /></p>
+<p><img src="https://github.com/blackears/Photoshop-Perspective-Tool/blob/master/doc/wiki/pathParabola.png" width="452" height="400" /></p>
 <p>&nbsp;</p>
+
+
 <h2>Demonstrations</h2>
 <p>One point perspective:</p>
 
@@ -81,4 +91,3 @@
 
 			<hr/>
 			Return to <a href="http://www.kitfox.com">www.kitfox.com</a>
-</div>
