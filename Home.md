@@ -71,23 +71,16 @@
 <p>&nbsp;</p>
 
 
-<h2>Demonstrations</h2>
-<p>One point perspective:</p>
+<h2>Demos on Youtube</h2>
 
-<p><iframe width="420" height="315" src="http://www.youtube.com/embed/tTAqFwki52w" frameborder="0" allowfullscreen></iframe></p>
+<p><a href="http://www.youtube.com/embed/tTAqFwki52w">One point perspective</a></p>
 
-<p>Two point perspective:</p>
-<p><iframe width="420" height="315" src="http://www.youtube.com/embed/D0metrUhcmU" frameborder="0" allowfullscreen>
-  <p>&nbsp;</p>
-  <p>&nbsp;</p>
-  </iframe></p>
+<p><a href="http://www.youtube.com/embed/D0metrUhcmU">Two point perspective</a></p>
 
-<p>Fisheye (Four point) perspective:</p>
-
-<p><iframe width="420" height="315" src="http://www.youtube.com/embed/PrEBnQBTggI" frameborder="0" allowfullscreen></iframe></p>
+<p><a href="http://www.youtube.com/embed/PrEBnQBTggI">Fisheye (Four point) perspective</a></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-			<hr/>
-			Return to <a href="http://www.kitfox.com">www.kitfox.com</a>
+
+<p>Return to <a href="http://www.kitfox.com">www.kitfox.com</a></p>
